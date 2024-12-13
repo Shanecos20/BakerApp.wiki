@@ -20,6 +20,9 @@ Welcome to the Bakehouse Recipes Wiki! This guide is designed for the Data Repre
 
 Bakehouse Recipes is a comprehensive platform for baking enthusiasts to discover, share, and manage a vast collection of recipes. Whether you're a beginner looking to try out new baking ideas or a seasoned baker aiming to showcase your specialties, Bakehouse Recipes offers a user-friendly interface and a rich set of features to cater to your needs.
 
+![image](https://github.com/user-attachments/assets/7471f213-cf28-4bde-ad0a-2509e9ef98e1)
+
+
 ### What You Can Do:
 
 1. **Explore Recipes:** Browse through a diverse range of recipes categorized by type, ingredients, and popularity.
