@@ -64,6 +64,9 @@ Managing your account is simple with Bakehouse Recipes. Here's how you can log i
 3. **Submit the Form:**
    - Click the **"Login"** button to access your account.
 
+![image](https://github.com/user-attachments/assets/f140b525-fa03-4f49-8e7a-e9a9bccc49c7)
+
+
 #### Registering an Account
 
 1. **Navigate to the Register Page:**
@@ -78,6 +81,9 @@ Managing your account is simple with Bakehouse Recipes. Here's how you can log i
    - Click the **"Register"** button to create your account.
    - Upon successful registration, you'll be automatically logged in and redirected to the home page.
 
+![image](https://github.com/user-attachments/assets/076ebc51-d481-4667-85fb-878d29a85e9d)
+
+
 #### Logging Out
 
 1. **Navigate to the user icon in the Nav bar:**
@@ -86,6 +92,7 @@ Managing your account is simple with Bakehouse Recipes. Here's how you can log i
 2. **Logout:**
    - Click on the Logout button that appears in the dropdown menu.
 
+![image](https://github.com/user-attachments/assets/089cb01b-bdb4-4526-88c5-cf8a7e751351)
 
 ---
 
@@ -102,8 +109,14 @@ Discover a variety of recipes tailored to your preferences.
 3. **Search for Specific Recipes:**
    - Use the search bar to find recipes by name or ingredient.
 
+![image](https://github.com/user-attachments/assets/ff1a48aa-2abe-4c9d-b772-897ad6c381ef)
+
+
 4. **View Recipe Details:**
    - Click on **"View Details"** on any recipe card to see comprehensive information, including ingredients and instructions.
+
+![image](https://github.com/user-attachments/assets/d561e040-f55b-4509-b2f6-7b53b0780cc0)
+
 
 ### Saving Recipes
 
@@ -118,6 +131,9 @@ Keep track of your favorite recipes for easy access.
 
 3. **Access Saved Recipes:**
    - Click on **"My Recipes"** in the navigation bar and navigate to the **"Saved Recipes"** section to view all your saved recipes.
+
+![image](https://github.com/user-attachments/assets/415e8506-6800-48f8-bfe8-b949ad9bba01)
+
 
 ### Creating a New Recipe
 
@@ -134,9 +150,15 @@ Share your unique baking creations with the community.
    - **Category:** Select the appropriate category (e.g., Cakes, Pastries, Bread).
    - **Instructions:** Add step-by-step instructions. You can add multiple steps by clicking **"+ Add Another Instruction"**.
 
+![image](https://github.com/user-attachments/assets/079e4ace-f785-44af-9710-bab5aa6fc1fa)
+
+
 3. **Submit the Form:**
    - Click **"Add Recipe"** to publish your recipe.
    - You'll be redirected to the **"All Recipes"** page upon successful submission.
+
+![image](https://github.com/user-attachments/assets/e8f040a2-70fd-4587-a2ca-53e24ae1095f)
+
 
 ### Editing and Deleting Your Recipes
 
@@ -151,7 +173,6 @@ Manage your recipes as your skills and preferences evolve.
 
 3. **Delete a Recipe:**
    - Click on **"Delete"** next to the recipe you wish to remove.
-   - Confirm the deletion to permanently remove the recipe from the platform.
 
 ### Rating Recipes
 
@@ -165,7 +186,11 @@ Provide feedback and help others discover the best recipes.
    - Your rating will be submitted, and the average rating will update accordingly.
 
 3. **View Ratings:**
-   - On each recipe card and details page, you can see the average rating and the number of ratings received.
+   - On each recipe card and details page, you can see the average rating and the number of ratings received.  
+   - To Note: You can only review recipes under different owner id's.
+ 
+![image](https://github.com/user-attachments/assets/4635816b-ac9c-47ad-9fdd-5e1026a4b400)
+
 
 ---
 
